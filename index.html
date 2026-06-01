@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>webdemo | Premium Serviced Apartments in Central Hanoi</title>
+  <meta name="description" content="Discover warm, premium, fully-furnished serviced apartments for rent in West Lake, Old Quarter, and central districts of Hanoi. Flexible stays and trusted concierge service.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- --- 1. STICKY TOP NAVIGATION --- -->
+  <header class="top-nav" id="top-nav">
+    <div class="container">
+      <!-- Logo Wordmark -->
+      <a href="#top" class="logo">
+        <i data-lucide="home"></i>
+        <span>webdemo</span>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#why-choose" class="nav-link">About</a>
+        <a href="#apartments" class="nav-link">Apartments</a>
+        <a href="#promise" class="nav-link">Services</a>
+        <a href="#locations" class="nav-link">Locations</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#footer" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <div class="language-toggle" id="language-toggle">
+          <i data-lucide="globe" style="width: 14px; height: 14px;"></i>
+          <span>EN</span>
+        </div>
+        <a href="#footer" class="btn btn-primary">Book a Viewing</a>
+        
+        <!-- Hamburger Menu Toggle (Mobile) -->
+        <div class="menu-toggle" id="menu-toggle">
+          <i data-lucide="menu"></i>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- 2. HERO SLIDER & COPY --- -->
+  <section class="hero-section" id="top">
+    <!-- Slider Slides -->
+    <div class="hero-slider">
+      <div class="hero-slide active" style="background-image: url('assets/living-1.png');"></div>
+      <div class="hero-slide" style="background-image: url('assets/bedroom-1.png');"></div>
+      <div class="hero-slide" style="background-image: url('assets/kitchen-1.png');"></div>
+    </div>
+
+    <!-- Static Hero Overlay Content -->
+    <div class="container hero-content">
+      <div class="hero-copy">
+        <span class="kicker">Serviced Apartments In Central Hanoi</span>
+        <h1 class="display-lg">Find a calm home for your stay in Hanoi</h1>
+        <p class="body-lg">Fully furnished apartments with thoughtful service, flexible stays, and quiet central locations tailored for expats.</p>
+        <div class="hero-ctas">
+          <a href="#apartments" class="btn btn-primary">Explore Apartments</a>
+          <a href="#footer" class="btn btn-secondary" style="color: var(--on-dark); border-color: rgba(255,255,255,0.4); background: rgba(255,255,255,0.08); backdrop-filter: blur(8px);">Contact Us</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slider Dot Indicators -->
+    <div class="slider-indicators">
+      <span class="indicator-dot active" data-slide="0"></span>
+      <span class="indicator-dot" data-slide="1"></span>
+      <span class="indicator-dot" data-slide="2"></span>
+    </div>
+  </section>
+
+  <!-- --- 3. HERO SEARCH / FILTER CARD --- -->
+  <div class="search-card-container">
+    <div class="search-card" id="search-card">
+      
+      <!-- Location Filter -->
+      <div class="filter-field">
+        <label for="filter-location">Location</label>
+        <select id="filter-location">
+          <option value="all">All locations</option>
+          <option value="West Lake">West Lake</option>
+          <option value="Old Quarter">Old Quarter</option>
+          <option value="Ba Dinh">Ba Dinh</option>
+          <option value="Hai Ba Trung">Hai Ba Trung</option>
+        </select>
+      </div>
+
+      <!-- Bedrooms Filter -->
+      <div class="filter-field">
+        <label for="filter-beds">Bedrooms</label>
+        <select id="filter-beds">
+          <option value="any">Any</option>
+          <option value="1">1 Bed</option>
+          <option value="2">2 Beds</option>
+          <option value="3">3 Beds</option>
+        </select>
+      </div>
+
+      <!-- Baths Filter -->
+      <div class="filter-field">
+        <label for="filter-baths">Baths</label>
+        <select id="filter-baths">
+          <option value="any">Any</option>
+          <option value="1">1 Bath</option>
+          <option value="2">2 Baths</option>
+          <option value="3">3 Baths</option>
+        </select>
+      </div>
+
+      <!-- Budget Filter -->
+      <div class="filter-field">
+        <label for="filter-budget">Max Budget</label>
+        <select id="filter-budget">
+          <option value="any">Any budget</option>
+          <option value="800">Under $800</option>
+          <option value="1000">Under $1000</option>
+          <option value="1500">Under $1500</option>
+          <option value="2500">Under $2500</option>
+        </select>
+      </div>
+
+      <!-- Search Trigger CTA -->
+      <button class="btn-search" id="btn-search">
+        <i data-lucide="search" style="width: 18px; height: 18px;"></i>
+        <span>Find Homes</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- --- 4. WHY CHOOSE US SECTION --- -->
+  <section class="why-choose-section" id="why-choose">
+    <div class="container why-choose-layout">
+      <!-- Left side copy and features -->
+      <div class="why-choose-text">
+        <span class="kicker">Why Choose webdemo</span>
+        <h2 class="display-md">Boutique apartment living made simple</h2>
+        <p>We combine the design integrity and warmth of a home with the reliable services of a high-end boutique hotel, perfectly situated in Hanoi's premium expat enclaves.</p>
+        
+        <div class="why-features-stack">
+          <!-- Feature 1 -->
+          <div class="why-feature-card">
+            <div class="feature-icon-bubble">
+              <i data-lucide="sparkles"></i>
+            </div>
+            <div class="feature-content">
+              <h3>Managed & serviced homes</h3>
+              <p>Professional regular cleaning, linen changes, and 24/7 technical repair coordination at your request.</p>
+            </div>
+          </div>
+          <!-- Feature 2 -->
+          <div class="why-feature-card">
+            <div class="feature-icon-bubble">
+              <i data-lucide="map-pin"></i>
+            </div>
+            <div class="feature-content">
+              <h3>Central Hanoi locations</h3>
+              <p>Live in safe, peaceful streets around West Lake, Ba Dinh, and Hoan Kiem, minutes from top dining options.</p>
+            </div>
+          </div>
+          <!-- Feature 3 -->
+          <div class="why-feature-card">
+            <div class="feature-icon-bubble">
+              <i data-lucide="calendar"></i>
+            </div>
+            <div class="feature-content">
+              <h3>Flexible long-term comfort</h3>
+              <p>Hassle-free contracting starting from 1 month, tailored perfectly for long-term travelers and expats.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right side overlapping collage -->
+      <div class="image-collage-container">
+        <img class="collage-img collage-img-main" src="assets/living-1.png" alt="Warm cozy living room design with wooden floors">
+        <img class="collage-img collage-img-sub1" src="assets/kitchen-1.png" alt="Fully equipped modern kitchen of the apartment">
+        <img class="collage-img collage-img-sub2" src="assets/balcony-1.png" alt="Sunny coffee balcony with plants">
+      </div>
+    </div>
+  </section>
+
+  <!-- --- 5. FEATURED APARTMENTS SECTION --- -->
+  <section class="apartments-section" id="apartments">
+    <div class="container">
+      <div class="section-header-centered">
+        <span class="kicker">Featured Listings</span>
+        <h2 class="display-md">Available serviced apartments</h2>
+        <p>Hand-picked apartments furnished with warm aesthetics, natural wood textures, and premium equipment.</p>
+      </div>
+
+      <!-- 3-Column Apartment Grid -->
+      <div class="apartment-grid" id="apartment-grid">
+        
+        <!-- Apartment Card 1 -->
+        <article class="apartment-card" data-location="West Lake" data-beds="1" data-baths="1" data-price="850">
+          <div class="card-image-wrapper">
+            <span class="status-badge">Available</span>
+            <span class="price-pill">$850/mo</span>
+            <img src="assets/living-1.png" alt="West Lake Calm Residence living room">
+            <div class="card-image-overlay"></div>
+          </div>
+          <div class="apartment-card-body">
+            <div class="apt-location">
+              <i data-lucide="map-pin" style="width: 14px; height: 14px;"></i>
+              <span>Tay Ho, Hanoi</span>
+            </div>
+            <h3 class="title-md">West Lake Calm Residence</h3>
+            <div class="apt-amenities">
+              <div class="amenity-chip"><i data-lucide="bed"></i><span>1 Bed</span></div>
+              <div class="amenity-chip"><i data-lucide="bath"></i><span>1 Bath</span></div>
+              <div class="amenity-chip"><i data-lucide="maximize-2"></i><span>55 m²</span></div>
+            </div>
+            <div class="card-cta">
+              <span>View Details <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Apartment Card 2 -->
+        <article class="apartment-card" data-location="Old Quarter" data-beds="2" data-baths="2" data-price="1250">
+          <div class="card-image-wrapper">
+            <span class="status-badge">Available</span>
+            <span class="price-pill">$1,250/mo</span>
+            <img src="assets/bedroom-1.png" alt="Old Quarter City Apartment bed">
+            <div class="card-image-overlay"></div>
+          </div>
+          <div class="apartment-card-body">
+            <div class="apt-location">
+              <i data-lucide="map-pin" style="width: 14px; height: 14px;"></i>
+              <span>Hoan Kiem, Hanoi</span>
+            </div>
+            <h3 class="title-md">Old Quarter City Apartment</h3>
+            <div class="apt-amenities">
+              <div class="amenity-chip"><i data-lucide="bed"></i><span>2 Beds</span></div>
+              <div class="amenity-chip"><i data-lucide="bath"></i><span>2 Baths</span></div>
+              <div class="amenity-chip"><i data-lucide="maximize-2"></i><span>82 m²</span></div>
+            </div>
+            <div class="card-cta">
+              <span>View Details <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Apartment Card 3 -->
+        <article class="apartment-card" data-location="Ba Dinh" data-beds="3" data-baths="2" data-price="1600">
+          <div class="card-image-wrapper">
+            <span class="status-badge">Available</span>
+            <span class="price-pill">$1,600/mo</span>
+            <img src="assets/kitchen-1.png" alt="Ba Dinh Garden Suite dining space">
+            <div class="card-image-overlay"></div>
+          </div>
+          <div class="apartment-card-body">
+            <div class="apt-location">
+              <i data-lucide="map-pin" style="width: 14px; height: 14px;"></i>
+              <span>Ba Dinh, Hanoi</span>
+            </div>
+            <h3 class="title-md">Ba Dinh Garden Suite</h3>
+            <div class="apt-amenities">
+              <div class="amenity-chip"><i data-lucide="bed"></i><span>3 Beds</span></div>
+              <div class="amenity-chip"><i data-lucide="bath"></i><span>2 Baths</span></div>
+              <div class="amenity-chip"><i data-lucide="maximize-2"></i><span>120 m²</span></div>
+            </div>
+            <div class="card-cta">
+              <span>View Details <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Apartment Card 4 -->
+        <article class="apartment-card" data-location="Hai Ba Trung" data-beds="1" data-baths="1" data-price="620">
+          <div class="card-image-wrapper">
+            <span class="status-badge">Available</span>
+            <span class="price-pill">$620/mo</span>
+            <img src="assets/balcony-1.png" alt="Central Studio With Balcony cozy space">
+            <div class="card-image-overlay"></div>
+          </div>
+          <div class="apartment-card-body">
+            <div class="apt-location">
+              <i data-lucide="map-pin" style="width: 14px; height: 14px;"></i>
+              <span>Hai Ba Trung, Hanoi</span>
+            </div>
+            <h3 class="title-md">Central Studio With Balcony</h3>
+            <div class="apt-amenities">
+              <div class="amenity-chip"><i data-lucide="bed"></i><span>1 Bed</span></div>
+              <div class="amenity-chip"><i data-lucide="bath"></i><span>1 Bath</span></div>
+              <div class="amenity-chip"><i data-lucide="maximize-2"></i><span>42 m²</span></div>
+            </div>
+            <div class="card-cta">
+              <span>View Details <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Apartment Card 5 -->
+        <article class="apartment-card" data-location="West Lake" data-beds="3" data-baths="3" data-price="2200">
+          <div class="card-image-wrapper">
+            <span class="status-badge">Available</span>
+            <span class="price-pill">$2,200/mo</span>
+            <!-- Recropped living room view -->
+            <img src="assets/living-1.png" alt="Family Lakeview Home view window" style="object-position: top center;">
+            <div class="card-image-overlay"></div>
+          </div>
+          <div class="apartment-card-body">
+            <div class="apt-location">
+              <i data-lucide="map-pin" style="width: 14px; height: 14px;"></i>
+              <span>West Lake, Hanoi</span>
+            </div>
+            <h3 class="title-md">Family Lakeview Home</h3>
+            <div class="apt-amenities">
+              <div class="amenity-chip"><i data-lucide="bed"></i><span>3 Beds</span></div>
+              <div class="amenity-chip"><i data-lucide="bath"></i><span>3 Baths</span></div>
+              <div class="amenity-chip"><i data-lucide="maximize-2"></i><span>160 m²</span></div>
+            </div>
+            <div class="card-cta">
+              <span>View Details <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Apartment Card 6 -->
+        <article class="apartment-card" data-location="Dong Da" data-beds="1" data-baths="1" data-price="760">
+          <div class="card-image-wrapper">
+            <span class="status-badge">Available</span>
+            <span class="price-pill">$760/mo</span>
+            <!-- Recropped bedroom view -->
+            <img src="assets/bedroom-1.png" alt="Minimal Serviced Apartment sleek design" style="object-position: bottom center;">
+            <div class="card-image-overlay"></div>
+          </div>
+          <div class="apartment-card-body">
+            <div class="apt-location">
+              <i data-lucide="map-pin" style="width: 14px; height: 14px;"></i>
+              <span>Dong Da, Hanoi</span>
+            </div>
+            <h3 class="title-md">Minimal Serviced Apartment</h3>
+            <div class="apt-amenities">
+              <div class="amenity-chip"><i data-lucide="bed"></i><span>1 Bed</span></div>
+              <div class="amenity-chip"><i data-lucide="bath"></i><span>1 Bath</span></div>
+              <div class="amenity-chip"><i data-lucide="maximize-2"></i><span>48 m²</span></div>
+            </div>
+            <div class="card-cta">
+              <span>View Details <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- --- 6. SERVICE PROMISE (EDITORIAL BAND) --- -->
+  <section class="editorial-band" id="promise">
+    <div class="container editorial-layout">
+      <!-- Left image -->
+      <div class="editorial-image">
+        <img src="assets/bathroom-1.png" alt="Luxury clean marble bathroom detail">
+      </div>
+      <!-- Right text + stats cards -->
+      <div class="editorial-copy">
+        <span class="kicker">The webdemo Promise</span>
+        <h2 class="display-md">Premium hospitality meets local charm</h2>
+        <p class="body-md">We ensure that your life in Hanoi is comfortable, quiet, and fully supported. Our services are tailored specifically to allow business travelers and expats to focus entirely on their work and leisure.</p>
+        
+        <div class="stats-grid">
+          <!-- Stat 1 -->
+          <div class="stat-card-dark">
+            <span class="stat-num">24/7</span>
+            <span class="stat-label">Support Team</span>
+          </div>
+          <!-- Stat 2 -->
+          <div class="stat-card-dark">
+            <span class="stat-num">6+</span>
+            <span class="stat-label">Central Districts</span>
+          </div>
+          <!-- Stat 3 -->
+          <div class="stat-card-dark">
+            <span class="stat-num">100+</span>
+            <span class="stat-label">Furnished Homes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- 7. INTERACTIVE MAP SECTION --- -->
+  <section class="map-section" id="locations">
+    <div class="container">
+      <div class="section-header-centered">
+        <span class="kicker">Neighborhood Guide</span>
+        <h2 class="display-md">Apartments in premium central districts</h2>
+        <p>Hanoi's neighborhoods each carry distinct rhythms. Tap an area on our interactive locator below to see featured collections.</p>
+      </div>
+
+      <!-- Interactive Map Wrapper -->
+      <div class="map-wrapper">
+        <!-- Mock Map Artboard -->
+        <div class="mock-map" id="mock-map">
+          <!-- Interactive map pins -->
+          <div class="map-pin pin-westlake active" data-district="West Lake" title="West Lake (Tay Ho)"></div>
+          <div class="map-pin pin-oldquarter" data-district="Old Quarter" title="Old Quarter (Hoan Kiem)"></div>
+          <div class="map-pin pin-badinh" data-district="Ba Dinh" title="Ba Dinh"></div>
+          <div class="map-pin pin-haibatrung" data-district="Hai Ba Trung" title="Hai Ba Trung"></div>
+        </div>
+
+        <!-- Floating information card overlay -->
+        <div class="map-overlay-card">
+          <h3 class="title-md" id="map-district-title">West Lake</h3>
+          <p id="map-district-desc">The ultimate expat haven. Peaceful lakeside pathways, diverse international dining options, and stunning sunset cafes.</p>
+          
+          <div class="district-list">
+            <div class="district-item active" data-district="West Lake">
+              <span class="name">West Lake (Tay Ho)</span>
+              <span class="count">2 Homes</span>
+            </div>
+            <div class="district-item" data-district="Old Quarter">
+              <span class="name">Old Quarter (Hoan Kiem)</span>
+              <span class="count">1 Home</span>
+            </div>
+            <div class="district-item" data-district="Ba Dinh">
+              <span class="name">Ba Dinh</span>
+              <span class="count">1 Home</span>
+            </div>
+            <div class="district-item" data-district="Hai Ba Trung">
+              <span class="name">Hai Ba Trung</span>
+              <span class="count">1 Home</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <p class="map-mobile-hint"><i data-lucide="hand" style="width: 14px; height: 14px; vertical-align: middle;"></i> Use two fingers to move and zoom the map.</p>
+    </div>
+  </section>
+
+  <!-- --- 8. TESTIMONIALS --- -->
+  <section class="testimonial-section">
+    <div class="container testimonial-container">
+      <div class="testimonial-quotes-icon">“</div>
+      
+      <!-- Slider Track -->
+      <div class="testimonial-slider">
+        <!-- Slide 1 -->
+        <div class="testimonial-slide active">
+          <blockquote class="testimonial-text">"Living with webdemo has made my transition to Hanoi extremely seamless. The team resolves maintenance tasks immediately, and the apartment is incredibly peaceful."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">M.K</div>
+            <div class="author-info">
+              <div class="author-name">Mark K.</div>
+              <div class="author-title">Expat from Germany (Tay Ho Tenant)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="testimonial-slide">
+          <blockquote class="testimonial-text">"A beautifully designed, warm interior that genuinely feels like home. The cleaning staff is absolutely polite and thorough. Highly recommended for long-term expat stays."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">S.A</div>
+            <div class="author-info">
+              <div class="author-name">Sarah A.</div>
+              <div class="author-title">Expat from Singapore (Ba Dinh Tenant)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="testimonial-slide">
+          <blockquote class="testimonial-text">"The location is stellar, located in a quiet alley but seconds away from amazing food. Flexible lease terms helped me extend my stay hassle-free."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">D.L</div>
+            <div class="author-info">
+              <div class="author-name">David L.</div>
+              <div class="author-title">Expat from UK (Hoan Kiem Tenant)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide dots navigation -->
+      <div class="testimonial-dots">
+        <span class="testimonial-dot active" data-index="0"></span>
+        <span class="testimonial-dot" data-index="1"></span>
+        <span class="testimonial-dot" data-index="2"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- 9. PHOTO GALLERY --- -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header-centered">
+        <span class="kicker">Interior Inspirations</span>
+        <h2 class="display-md">Take a look inside our apartments</h2>
+        <p>Warm ambient lighting, authentic timber floors, clean lines, and premium details. Tap any image to expand.</p>
+      </div>
+
+      <!-- Masonry Grid -->
+      <div class="gallery-masonry">
+        <div class="gallery-item gallery-span-2w gallery-span-2h">
+          <img src="assets/living-1.png" alt="Spacious warm living room under afternoon sun">
+          <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+        </div>
+        <div class="gallery-item gallery-span-2h">
+          <img src="assets/bedroom-1.png" alt="Cosy bedroom setup with soft morning sun">
+          <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/kitchen-1.png" alt="Sleek wooden kitchen and dining details">
+          <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/bathroom-1.png" alt="Polished boutique marble bathroom finish">
+          <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+        </div>
+        <div class="gallery-item gallery-span-2w">
+          <img src="assets/balcony-1.png" alt="Private leafy terrace with morning coffee corner">
+          <div class="gallery-overlay"><i data-lucide="zoom-in"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Popup Overlay -->
+  <div class="lightbox" id="lightbox">
+    <span class="lightbox-close" id="lightbox-close">&times;</span>
+    <div class="lightbox-content">
+      <img src="" id="lightbox-img" alt="Lightbox zoom-in image">
+    </div>
+  </div>
+
+  <!-- --- 10. PARTNERS SECTION --- -->
+  <section class="partners-section">
+    <div class="container">
+      <div class="partners-grid">
+        <div class="partner-tile">
+          <h4>West Lake Residence</h4>
+          <span>Premium Serviced</span>
+        </div>
+        <div class="partner-tile">
+          <h4>Central Suites</h4>
+          <span>City Boutique</span>
+        </div>
+        <div class="partner-tile">
+          <h4>Garden Homes</h4>
+          <span>Quiet Retreats</span>
+        </div>
+        <div class="partner-tile">
+          <h4>City Apartments</h4>
+          <span>Modern Living</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- 11. FOOTER --- -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        
+        <!-- Brand Info column -->
+        <div class="footer-column footer-brand">
+          <a href="#top" class="logo">
+            <i data-lucide="home" style="color: var(--accent-gold);"></i>
+            <span>webdemo</span>
+          </a>
+          <p>Boutique serviced apartments in Hanoi's most iconic central neighborhoods. Built for long-term comfort, safety, and serene expat living.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link"><i data-lucide="facebook" style="width: 18px; height: 18px;"></i></a>
+            <a href="#" class="social-link"><i data-lucide="instagram" style="width: 18px; height: 18px;"></i></a>
+            <a href="#" class="social-link"><i data-lucide="linkedin" style="width: 18px; height: 18px;"></i></a>
+          </div>
+        </div>
+
+        <!-- Links column -->
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#why-choose">About webdemo</a></li>
+            <li><a href="#apartments">Featured Apartments</a></li>
+            <li><a href="#promise">Services & Promises</a></li>
+            <li><a href="#locations">Neighborhood Guide</a></li>
+            <li><a href="#gallery">Photo Gallery</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact details column -->
+        <div class="footer-column">
+          <h3>Get in Touch</h3>
+          <div class="footer-contact-info">
+            <div class="contact-item">
+              <i data-lucide="map-pin" style="width: 18px; height: 18px;"></i>
+              <span>Hoan Kiem & Tay Ho Districts, Hanoi, Vietnam</span>
+            </div>
+            <div class="contact-item">
+              <i data-lucide="phone" style="width: 18px; height: 18px;"></i>
+              <span>+84 (0) 24 1234 5678</span>
+            </div>
+            <div class="contact-item">
+              <i data-lucide="mail" style="width: 18px; height: 18px;"></i>
+              <span>stay@webdemo.vn</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Newsletter column -->
+        <div class="footer-column">
+          <h3>Newsletter</h3>
+          <div class="footer-newsletter">
+            <p>Subscribe to receive property listings updates and Hanoi neighborhood guidelines.</p>
+            <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+              <input type="email" placeholder="Your email address" required aria-label="Email Address">
+              <button type="submit">Join</button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright row -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 webdemo Serviced Apartments. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- --- 12. FLOATING CONTACT BUBBLE STACK (TikTok style vertical action rail) --- -->
+  <aside class="floating-contact-stack">
+    <!-- Phone Call Bubble -->
+    <a href="tel:+842412345678" class="contact-bubble bubble-phone" aria-label="Call webdemo Concierge">
+      <i data-lucide="phone"></i>
+      <span class="contact-bubble-label">Call</span>
+    </a>
+
+    <!-- Booking Message Bubble -->
+    <a href="#footer" class="contact-bubble bubble-message" aria-label="Send Booking Request">
+      <i data-lucide="message-circle"></i>
+      <span class="contact-bubble-label">Message</span>
+    </a>
+
+    <!-- Email Contact Bubble -->
+    <a href="mailto:stay@webdemo.vn" class="contact-bubble bubble-mail" aria-label="Email webdemo Concierge">
+      <i data-lucide="mail"></i>
+      <span class="contact-bubble-label">Email</span>
+    </a>
+
+    <!-- Chat Zalo/Support Bubble -->
+    <a href="#" class="contact-bubble bubble-chat" onclick="event.preventDefault(); alert('Starting chat with concierge support...');" aria-label="Live Chat Support">
+      <i data-lucide="message-square"></i>
+      <span class="contact-bubble-label">Chat</span>
+    </a>
+  </aside>
+
+  <!-- --- INDEX JS CONTROLLER --- -->
+  <script src="index.js"></script>
+  
+  <!-- Initialize Lucide Icons -->
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
